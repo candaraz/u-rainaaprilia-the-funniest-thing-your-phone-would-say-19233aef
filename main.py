@@ -1,6 +1,6 @@
 ENTRY = (
-    "I'm the map. You texted 'five minutes away' 38 minutes ago "
-    "and left the couch four minutes ago — she doesn't need GPS to know."
+    "I'm your phone: 47 minutes on this toilet, your legs are numb, "
+    "your meeting started 12 minutes ago — and I'm 'the distraction'?"
 )
 
 
